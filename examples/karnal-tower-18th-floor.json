@@ -1,0 +1,16 @@
+{
+  "buildingId": "karnal-tower-sim-01",
+  "buildingName": "Hypothetical Residential Tower (Karnal Scenario)",
+  "city": "Karnal",
+  "detectors": [
+    {
+      "detectorAddress": "L18-CORR-SMK-04",
+      "floorNumber": 18,
+      "zoneLabel": "18th Floor Shared Corridor",
+      "coverage": "shared_corridor",
+      "exteriorElevationIds": ["NORTH-ELEV-18", "EAST-ELEV-18"],
+      "fixedCameraIds": ["CAM-18-CORR-A", "CAM-GROUND-NORTH"],
+      "recordVerified": true
+    }
+  ]
+}

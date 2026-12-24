@@ -1,0 +1,21 @@
+{
+  "name": "@glamarode/alarm-to-aerial-view",
+  "version": "0.1.0",
+  "description": "Open-source reference architecture and coordination boundaries for high-rise fire response in India (Taurelia OS research concept).",
+  "type": "module",
+  "main": "./dist/coordinator.js",
+  "types": "./dist/coordinator.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/glamarode-technologies-in/alarm-to-aerial-view.git"
+  },
+  "author": "Devansh Bhana <devanshbhana47@gmail.com>",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
